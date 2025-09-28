@@ -1,0 +1,768 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+
+.card{
+    width: 300px;
+height: 300px;
+
+border-radius: 30px;
+    background: rgb(255, 255, 255);
+
+
+    box-shadow: 0px 4px 13.3px 0px rgba(0, 0, 0, 0.25);
+
+}
+
+
+
+
+body{
+background: rgba(245, 245, 245, 1);
+
+}
+
+
+
+
+.card__title9{
+     font-family: 'Inter',sans-serif;
+   margin-left: 100px;
+    font-size: 14px;
+font-weight: 500;
+font-style: bold;
+}
+
+
+
+
+
+.card__imgm{
+margin-left: 80px;
+}
+
+
+
+
+
+
+
+
+
+.card__img{
+    display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 50px;
+margin-top: 30px;
+
+display: flex;
+justify-content: center;
+}
+
+
+.card__title{
+    font-family: 'Inter',sans-serif;
+   margin-left: 120px;
+    font-size: 14px;
+font-weight: 500;
+font-style: bold;
+
+
+}
+
+
+
+.card__titlee{
+        font-family: 'Inter',sans-serif;
+   margin-left: 100px;
+    font-size: 14px;
+font-weight: 500;
+font-style: bold;
+
+}
+
+
+
+
+.orovchi{
+    margin-top: 30px;
+}
+
+
+
+
+.orovchi1{
+    margin-top: 42px;
+}
+
+
+
+
+
+
+
+
+.card__img2{
+    margin-left: 1220px;
+    margin-top: 125px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card__title2{
+    color: grey;
+     font-family: 'Inter',sans-serif;
+    margin-top: 20px;
+
+}
+
+
+.card__div{
+    display: flex;
+    gap: 10px;
+margin-left: 40px;
+}
+
+
+
+.card__title3{
+      font-family: 'Inter',sans-serif;
+      font-size: 12px;
+      margin-top: 20px;
+      margin-left: 110px;
+ 
+}
+
+
+
+
+
+
+.first_box{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+
+
+
+
+
+
+
+
+
+.card2{
+        width: 260px;
+height: 260px;
+border: 2px solid rgb(176, 176, 176);
+border-radius: 30px;
+    background: rgb(255, 255, 255);
+}
+
+
+
+
+.card__img2{
+        display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 30px;
+margin-top: 30px;
+
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+
+
+
+.card__big{
+    display: flex;
+    gap: 40px;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+
+
+
+
+.card{
+    
+}
+
+
+
+.card__imgboshqa{
+    margin-left: 85px;
+}
+
+
+
+
+.card__imga{
+    margin-left: 90px;
+    margin-top: 20px;
+}
+
+
+
+
+
+.card__imgk{
+    margin-left: 65px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.orovchi3{
+    margin-top: 32px;
+}
+
+
+
+
+
+.orovchi4{
+    margin-top: 20px;
+}
+
+
+
+
+
+.orovchi2{
+    margin-top: 41px;
+}
+
+
+
+
+
+
+
+
+.card__imgboshqa2{
+    margin-left: 50px;
+}
+
+
+.card__imgu{
+    margin-left: 70px;
+}
+
+
+
+.card__imgo{
+    margin-left: 60px;
+}
+
+
+
+
+.card__imgt{
+    margin-left: 90px;
+}
+
+
+
+
+
+.b{
+    margin-top: 40px;
+
+
+}
+
+.container{
+    display: flex;
+justify-content: center;
+}
+
+
+
+
+.card__big{
+        display: flex;
+justify-content: center;
+}
+
+
+.card__title33{
+font-size: 12px;
+color: grey;
+margin-left: 30px;
+margin-top: 36px; font-family: 'Inter',sans-serif;
+}
+
+
+
+
+
+
+.card__titlet{
+        font-family: 'Inter',sans-serif;
+   margin-left: 100px;
+    font-size: 14px;
+font-weight: 500;
+font-style: bold;
+}
+
+
+
+
+
+
+
+.card__imgp{
+    margin-left: 70px;
+}
+
+
+
+
+
+
+
+
+.m{
+    margin-top: 20px;
+}
+
+
+
+
+
+.card__imgd{
+    margin-left: 90px;
+}
+
+
+
+
+
+.card__titleq{
+        font-family: 'Inter',sans-serif;
+   margin-left: 100px;
+    font-size: 14px;
+font-weight: 500;
+font-style: bold;
+}
+
+
+
+
+
+
+
+
+.v{
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card__inside__objects{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 40px;
+}
+
+
+
+.card__icon1{
+    margin-right: 20px;
+}
+
+
+.card__div2{
+    display: flex;
+gap: 10px;
+}
+
+
+
+.card__text2{
+   margin-top: 13px;
+   font-family: 'Inter',sans-serif;
+font-weight: 600;
+font-style:  Bold;
+font-size: 20px;
+color: rgba(188, 170, 170, 1);
+
+}
+
+
+
+.card__div3{
+        display: flex;
+gap: 10px;
+}
+
+
+
+
+.card__text3{
+       margin-top: 13px;
+   font-family: 'Inter',sans-serif;
+font-weight: 600;
+font-style:  Bold;
+font-size: 20px;
+color: rgba(188, 170, 170, 1);
+}
+
+
+
+
+.card__div4{
+            display: flex;
+gap: 10px;
+}
+
+
+
+
+
+.card__text4{
+           margin-top: 13px;
+   font-family: 'Inter',sans-serif;
+font-weight: 600;
+font-style:  Bold;
+font-size: 20px;
+color: rgb(255, 128, 0);
+}
+
+
+
+
+
+
+
+
+
+
+.card_bigcontainer2{
+    display: flex ;
+    gap: 90px;
+}
+
+
+
+.card__imgfirst{
+    margin-right: 80px;
+}
+
+
+
+
+.card__text5{
+    font-family: 'Inter',sans-serif;
+font-weight: 600;
+font-style:  Bold;
+font-size: 20px;
+border: 3px solid rgb(255, 102, 0) ;
+width: 170px;
+height: 60px;
+border-radius: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+color:rgb(255, 102, 0) ;
+
+
+}
+
+
+
+
+
+
+
+.card__hr{
+    margin-top: 50px;
+    box-shadow: 0px 4px 8.7px 0px rgba(0, 0, 0, 0.25);
+
+box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+
+}
+
+
+
+
+.card__nexttext{
+    font-family: 'Inter',sans-serif;
+font-weight: 600;
+font-style:  Bold;
+font-size: 40px;
+color: rgba(13, 12, 92, 1);
+
+}
+
+
+
+
+.card__nexticon{
+    display: flex;
+margin-top: 60px;
+gap: 30px;
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+.input{
+    width: 386px;
+height: 63px;
+border-radius: 20px;
+background-color: black;
+font-size: 20px;
+padding-left: 20px;
+}
+
+
+.input2{
+        width: 116px;
+height: 63px;
+border-radius: 20px;
+background-color: rgba(13, 13, 91, 1);
+font-size: 20px;
+padding-left: 20px;
+
+
+}
+
+
+
+
+.card__small{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+
+
+.card__imgsoat{
+    display: flex;
+    gap: 15px;
+}
+
+
+
+
+.card__textsoat{
+    font-family:'Inter',sans-serif ;
+font-weight: 600;
+font-style:  Bold;
+font-size: 32px;
+color: rgba(239, 64, 15, 1);
+
+}
+
+
+.card__input{
+    margin-top: 60px;
+
+}
+
+
+
+
+.card__imgsoat{
+    margin-top: 60px;
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card__end{
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+.hr{
+    margin-top: 30px;
+ 
+}
+
+
+
+
+
+
+.d{
+    font-family: 'Inter',sans-serif;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
